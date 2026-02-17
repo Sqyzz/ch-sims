@@ -1,0 +1,47 @@
+{
+  "experiment_name": "advanced_eva_clip_hubert_roberta_attention",
+  "task": "classification",
+  "visual_model": {
+    "name": "eva_clip",
+    "freeze": true
+  },
+  "audio_model": {
+    "name": "hubert",
+    "freeze": true
+  },
+  "text_model": {
+    "name": "roberta",
+    "freeze": true
+  },
+  "fusion_method": "attention",
+  "batch_size": 4,
+  "max_epochs": 100,
+  "patience": 10,
+  "visual_augment": true,
+  "audio_augment": true,
+  "text_augment": false,
+  "audio_noise_injection": 0.05,
+  "audio_pitch_shift": 0.05,
+  "audio_time_stretch": 1.0,
+  "audio_volume_change": 0.05,
+  "classifier_hidden_dim": 256,
+  "fusion_dropout": 0.3,
+  "optimizer": {
+    "name": "adam",
+    "visual_lr": 5e-6,
+    "audio_lr": 5e-5,
+    "text_lr": 5e-6,
+    "classifier_lr": 1e-4,
+    "fusion_lr": 1e-4,
+    "visual_decay": 1e-4,
+    "audio_decay": 1e-2,
+    "text_decay": 1e-4,
+    "classifier_decay": 0.0
+  },
+  "scheduler": {
+    "name": "plateau",
+    "factor": 0.1,
+    "patience": 5,
+    "min_lr": 1e-8
+  }
+}

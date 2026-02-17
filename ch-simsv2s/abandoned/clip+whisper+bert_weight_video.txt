@@ -1,0 +1,12 @@
+Test Accuracy: 71.6553
+Test F1: 0.7027
+Test Classification Report:
+              precision    recall  f1-score   support
+
+    Positive       0.71      0.72      0.72       175
+     Neutral       0.43      0.23      0.30        53
+    Negative       0.75      0.84      0.79       213
+
+    accuracy                           0.72       441
+   macro avg       0.63      0.59      0.60       441
+weighted avg       0.70      0.72      0.70       441

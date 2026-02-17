@@ -1,0 +1,25 @@
+{
+  "experiment_name": "multitask_classification_regression",
+  "task": "multitask",
+  "visual_model": {
+    "name": "clip",
+    "freeze": true
+  },
+  "audio_model": {
+    "name": "whisper",
+    "freeze": true
+  },
+  "text_model": {
+    "name": "bert",
+    "freeze": true
+  },
+  "fusion_method": "attention",
+  "batch_size": 8,
+  "max_epochs": 50,
+  "patience": 7,
+  "classification_weight": 1.0,
+  "regression_weight": 0.3,
+  "visual_augment": true,
+  "audio_augment": true,
+  "text_augment": false
+}

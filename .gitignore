@@ -1,0 +1,39 @@
+# macOS and editor
+.DS_Store
+._*
+.idea/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Large data/resources (do not push)
+Raw/
+Processed/
+results/
+reports/
+models/
+
+# Nested resource dirs
+**/Raw/
+**/Processed/
+**/results/
+**/reports/
+**/models/
+
+# Local artifacts
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.npy
+*.npz
+*.csv
+*.tsv
+*.xlsx
+*.mp4
+*.avi
+*.mov
+*.wav
+*.mp3
+*.mkv

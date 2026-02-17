@@ -1,0 +1,23 @@
+{
+  "experiment_name": "baseline_clip_whisper_bert",
+  "task": "classification",
+  "visual_model": {
+    "name": "clip",
+    "freeze": true
+  },
+  "audio_model": {
+    "name": "whisper",
+    "freeze": true
+  },
+  "text_model": {
+    "name": "bert",
+    "freeze": true
+  },
+  "fusion_method": "weighted_sum",
+  "batch_size": 8,
+  "max_epochs": 50,
+  "patience": 7,
+  "visual_augment": true,
+  "audio_augment": true,
+  "text_augment": false
+}
